@@ -38,6 +38,12 @@ git submodule sync --recursive
 git submodule update --init --recursive --remote
 ```
 
+## Get Latest Sub Repos Changes 
+
+```bash
+make submodules
+```
+
 ## Run locally
 
 Start the full local stack (builds images from submodule source):
