@@ -26,8 +26,8 @@ This repository aggregates the GTBS codebase as Git submodules and provides a si
 If you are cloning this repository from GitHub:
 
 ```bash
-git clone <your-meta-repo-url>.git
-cd gtbs-meta
+git clone <repo-url>.git
+cd the-gtbs-full
 git submodule update --init --recursive
 ```
 
@@ -125,4 +125,3 @@ Supported scenarios:
 ## Notes
 
 - This repo intentionally tracks service commit SHAs via submodules for reproducible demos.
-- `final-report` is not included as a submodule because it is maintained separately (Overleaf git remote).
